@@ -1,0 +1,16 @@
+AI AND SOFTWARE USE DISCLOSURE
+CHEM 13 - Organic Chemistry (Lecture)
+Asynchronous Activity No. 4: Build It, Read It
+
+1. Design-of-experiments software
+All designs, effect estimates, analyses of variance, residual diagnostics, Box-Cox plots, model graphs, project files and reports were produced in DOE Workbench, the course software for this activity.
+Citation: Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 - Organic Chemistry (Lecture), Bicol University.
+
+2. Generative AI assistance
+Generative AI was used to:
+- verify the correctness of the calculations (effects, coefficients, analysis-of-variance values, Lenth's margins of error, curvature, the Box-Cox decision and the activation energy) against the DOE Workbench output;
+- check grammar, wording and consistency of terminology; and
+- assist in drafting and formatting the written sections, tables and appendices of the paper.
+
+3. Verification of content
+All analyses were run in DOE Workbench, all hand calculations were checked against the program output, and all text was reviewed and edited before submission.
